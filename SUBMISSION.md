@@ -19,4 +19,4 @@ untouched and no optimality is claimed. Check: `python3 verify.py`
 independent C bitmask verifier `./verify2`; or `./run.sh`. Novelty:
 searches on 29 Dec 2026 of EPAD December submissions, OEIS and
 Zenodo/DataCite located no earlier values; a negative search is not proof
-of priority. Repository link to be inserted by sender.
+of priority. Repository: https://github.com/davidbp87-droid/erdos-1157-f3-lower-bounds
